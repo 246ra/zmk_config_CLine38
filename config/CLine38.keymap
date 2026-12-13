@@ -72,19 +72,19 @@
 &trackball_listener{
     input-processors = <
         &zip_temp_layer AMO 10000
-        &zip_xy_transform (INPUT_TRANSFORM_XY_SWAP | INPUT_TRANSFORM_Y_INVERT)
+        &zip_xy_transform INPUT_TRANSFORM_X_INVERT)
     >;
     sound {
         layers = <RAI>;
         input-processors = <
-            &zip_xy_transform (INPUT_TRANSFORM_XY_SWAP | INPUT_TRANSFORM_Y_INVERT)
+            &zip_xy_transform INPUT_TRANSFORM_X_INVERT
             &zip_keybind_arrow
         >;
     };
     snipe {
         layers = <MOV>;
         input-processors = <
-            &zip_xy_transform (INPUT_TRANSFORM_XY_SWAP | INPUT_TRANSFORM_Y_INVERT)
+            &zip_xy_transform INPUT_TRANSFORM_X_INVERT
             &zip_xy_scaler 1 2
             &zip_temp_layer AMO 10000
         >;
@@ -93,7 +93,7 @@
         layers = <MAC>;
         input-processors = <
             &zip_xy_to_scroll_mapper
-            &zip_scroll_transform INPUT_TRANSFORM_XY_SWAP
+            &zip_scroll_transform INPUT_TRANSFORM_Y_INVERT
             &zip_scroll_scaler 2 1
             &zip_scroll_snap
         >;
@@ -102,7 +102,7 @@
         layers = <SCL>;
         input-processors = <
             &zip_xy_to_scroll_mapper
-            &zip_scroll_transform INPUT_TRANSFORM_XY_SWAP
+            &zip_scroll_transform INPUT_TRANSFORM_Y_INVERT
             &zip_scroll_scaler 1 5
             &zip_scroll_snap
         >;
@@ -110,7 +110,7 @@
     mouse {
        layers = <FMO>;
        input-processors = <
-           &zip_xy_transform (INPUT_TRANSFORM_XY_SWAP | INPUT_TRANSFORM_Y_INVERT)
+           &zip_xy_transform INPUT_TRANSFORM_X_INVERT
        >;
     };
 };
