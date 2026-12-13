@@ -72,7 +72,7 @@
 &trackball_listener{
     input-processors = <
         &zip_temp_layer AMO 10000
-        &zip_xy_transform INPUT_TRANSFORM_X_INVERT)
+        &zip_xy_transform INPUT_TRANSFORM_X_INVERT
     >;
     sound {
         layers = <RAI>;
