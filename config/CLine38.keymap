@@ -93,7 +93,7 @@
         layers = <MAC>;
         input-processors = <
             &zip_xy_to_scroll_mapper
-            &zip_scroll_transform INPUT_TRANSFORM_Y_INVERT
+            &zip_scroll_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)~~```
             &zip_scroll_scaler 2 1
             &zip_scroll_snap
         >;
@@ -102,7 +102,7 @@
         layers = <SCL>;
         input-processors = <
             &zip_xy_to_scroll_mapper
-            &zip_scroll_transform INPUT_TRANSFORM_Y_INVERT
+            &zip_scroll_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)
             &zip_scroll_scaler 1 5
             &zip_scroll_snap
         >;
@@ -721,19 +721,19 @@
 
         MOVE {
             bindings = <
-&kp ESC         &kp INS              &kp INT5         &kp INT4          &none                                               &none          &kp K_APP  &kp BSPC   &kp DEL    &kp LC(BSPC)
-&hrml LGUI TAB  &hrml LSHFT LS(TAB)  &hrml LCTRL ESC  &hrml LALT GRAVE  &caps_word                                          &kp LEFT       &kp DOWN   &kp UP     &kp RIGHT  &kp RET
-&kp PSCRN       &kp LG(LS(S))        &kp LC(T)        &kp LC(I)         &kp LC(O)                                           &kp HOME       &kp PG_DN  &kp PG_UP  &kp END    &kp GRAVE
-                &kp TAB              &kp GLOBE        &lt SET LANG2     &lt MOV SPACE  &mt LSHFT LANG1        &lt LOW BSPC  &lt RAI RET                          &kp GLOBE
+&kp ESC         &kp INS              &kp INT5         &kp INT4          &none                                              &none          &kp K_APP  &kp BSPC   &kp DEL    &kp LC(BSPC)
+&hrml LGUI TAB  &hrml LSHFT LS(TAB)  &hrml LCTRL ESC  &hrml LALT GRAVE  &caps_word                                         &kp LEFT       &kp DOWN   &kp UP     &kp RIGHT  &kp RET
+&kp PSCRN       &kp LG(LS(S))        &kp LC(T)        &kp LC(I)         &kp LC(O)                                          &kp HOME       &kp PG_DN  &kp PG_UP  &kp END    &kp GRAVE
+                &kp TAB              &kp GLOBE        &lt SET LANG2     &lt MOV SPACE  &mt LSHFT LANG1        &lt SET DEL  &lt MAC SPACE                        &kp GLOBE
             >;
         };
 
         LOWER {
             bindings = <
-&kp LS(N1)  &kp LBKT   &kp LS(N3)    &kp LS(N4)     &kp LS(N5)                           &kp EQUAL  &kp LS(N6)  &kp LS(SQT)  &kp LS(N8)    &kp LS(N9)
-&kp LBRC    &kp UNDER  &kp MINUS     &kp INT1       &kp FSLH                             &kp LT     &kp LS(N8)  &kp RBKT     &kp LS(RBKT)  &kp AMPS
-&kp PLUS    &kp COLON  &kp LS(INT1)  &kp LS(INT3)   &kp QMARK                            &kp GT     &kp LS(N9)  &jrbrb       &kp LS(NUHS)  &jsqdq
-            &none      &none         &kp DEL        &kp RET     &kp BSPC          &none  &none                               &none
+&kp LS(N1)  &kp LBKT   &kp LS(N3)    &kp LS(N4)     &kp LS(N5)                             &kp EQUAL  &kp LS(N6)  &kp LS(SQT)  &kp LS(N8)    &kp LS(N9)
+&kp LBRC    &kp UNDER  &kp MINUS     &kp INT1       &kp FSLH                               &kp LT     &kp LS(N8)  &kp RBKT     &kp LS(RBKT)  &kp AMPS
+&kp PLUS    &kp COLON  &kp LS(INT1)  &kp LS(INT3)   &kp QMARK                              &kp GT     &kp LS(N9)  &jrbrb       &kp LS(NUHS)  &jsqdq
+            &none      &none         &kp DEL        &lt MAC RET  &lt SET BSPC       &none  &none                               &none
             >;
         };
 
