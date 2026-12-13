@@ -54,7 +54,7 @@ manifest:
     - name: zmk-input-processor-keybind
       remote: zettaface
       revision: main
-      - name: zmk-scroll-snap
+    - name: zmk-scroll-snap
       remote: kot149
       revision: v1
   self:
