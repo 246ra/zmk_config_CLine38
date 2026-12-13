@@ -8,6 +8,7 @@
 #include <input/processors/zmk-input-processor-keybind.dtsi>
 #include <dt-bindings/zmk/input_transform.h>
 #include <zephyr/dt-bindings/input/input-event-codes.h>
+#include <behaviors/rgbled_widget.dtsi>
 
 #define ZMK_POINTING_DEFAULT_MOVE_VAL 2700
 #define ZMK_POINTING_DEFAULT_SCRL_VAL 100
