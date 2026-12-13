@@ -655,7 +655,15 @@
             >;
         };
 
-        
+        WAKASAGI {
+            bindings = <
+&kp Q           &kp P            &kp R          &kp D          &kp C                                               &kp B        &kp K         &kp U          &kp Y          &kp X
+&hrml LGUI A    &hrml LSHFT T    &hrml LCTRL N  &hrml LALT S   &kp W                                               &kp M        &hrmr RALT H  &hrmr RCTRL E  &hrmr RSHFT I  &hrmr RGUI O
+&kltl MOU FSLH  &kltl MAC COMMA  &kltl RAI L    &kltl LOW G    &kp J                                               &kp F        &kltr LOW V   &wjseco        &kltr MAC Z    &kltr MOU DOT
+                &kp TAB          &kp GLOBE      &lt SET LANG2  &lt MOV SPACE  &mt LSHFT LANG1        &lt LOW BSPC  &lt RAI RET                               &kp GLOBE
+            >;
+        };
+
         OONISHI {
             bindings = <
 &kp Q         &kp L          &kp U          &kp COMMA      &kp DOT                                             &kp F        &kp W         &kp R          &kp Y          &kp P
