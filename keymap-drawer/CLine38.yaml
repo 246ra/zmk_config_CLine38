@@ -311,8 +311,8 @@ layers:
   - {t: LANG2, h: SETUP}
   - {t: SPACE, h: MOVE, type: held}
   - {t: LANG1, h: LSHFT}
-  - {t: BSPC, h: LOWER}
-  - {t: RET, h: RAISE}
+  - {t: DEL, h: SETUP}
+  - {t: SPACE, h: MACRO}
   - GLOBE
   LOWER:
   - Sft+1
@@ -348,8 +348,8 @@ layers:
   - ''
   - ''
   - DEL
-  - RET
-  - BSPC
+  - {t: RET, h: MACRO}
+  - {t: BSPC, h: SETUP}
   - ''
   - ''
   - ''
