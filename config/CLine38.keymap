@@ -757,10 +757,10 @@
         };
         SETUP {
             bindings = <
-&kp C_MUTE    &kp C_PP    &none         &none     &kp LCAPS                                  &kp CAPS    &none     &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2
-&kp C_VOL_UP  &kp C_NEXT  &kp C_BRI_UP  &ind_bat  &kp LNLCK                                  &kp KP_NUM  &ind_bat  &bt BT_SEL 3  &bt BT_SEL 4  &bt BT_SEL 5
-&kp C_VOL_DN  &kp C_PREV  &kp C_BRI_DN  &ind_con  &kp LSLCK                                  &kp SLCK    &ind_con  &none         &bt BT_CLR    &bt BT_CLR_ALL
-              &sys_reset  &none         &none     &none      &bootloader        &bootloader  &none                               &sys_reset
+&kp C_MUTE    &kp C_PP    &none         &&out OUT_USB  &kp LCAPS                                  &kp CAPS    &&out OUT_USB  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2
+&kp C_VOL_UP  &kp C_NEXT  &kp C_BRI_UP  &ind_bat       &kp LNLCK                                  &kp KP_NUM  &ind_bat       &bt BT_SEL 3  &bt BT_SEL 4  &bt BT_SEL 5
+&kp C_VOL_DN  &kp C_PREV  &kp C_BRI_DN  &ind_con       &kp LSLCK                                  &kp SLCK    &ind_con       &none         &bt BT_CLR    &bt BT_CLR_ALL
+              &sys_reset  &none         &none          &none      &bootloader        &bootloader  &none                                    &sys_reset
             >;
         };
 
