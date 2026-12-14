@@ -32,7 +32,8 @@
 #define SET 12
 #define SCL 13
 
-&mt {
+// layerの設定
+&lt {
     flavor = "tap-preferred"; // タップ優先
     tapping-term-ms = <150>;  // tap < ms < hold 扱いになる
     quick-tap-ms = <170>;     // 秒数内にダブルタップすることで連続入力
