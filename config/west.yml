@@ -8,6 +8,14 @@ manifest:
       url-base: https://github.com/caksoylar
     - name: takamaru-fpv  # <-- Battery level smoothing
       url-base: https://github.com/takamaru-fpv
+    - name: sekigon-gonnoc
+      url-base: https://github.com/sekigon-gonnoc
+    - name: eswai
+      url-base: https://github.com/eswai
+    - name: zettaface
+      url-base: https://github.com/zettaface
+    - name: kot149
+      url-base: https://github.com/kot149
 
   projects:
     # ZMK: DYA Studio 用カスタム RPC サブシステム付き cormoran fork
@@ -38,5 +46,17 @@ manifest:
     - name: zmk-rgbled-widget
       remote: caksoylar
       revision: v0.3-branch
+
+    # 個人的追加分
+    - name: zmk-naginata
+      remote: eswai
+      revision: main
+    - name: zmk-input-processor-keybind
+      remote: zettaface
+      revision: main
+    - name: zmk-scroll-snap
+      remote: kot149
+      revision: v1
+
   self:
     path: config
