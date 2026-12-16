@@ -488,7 +488,7 @@
             bindings = <
 &kp Q         &kp W          &kp E          &kp R          &kp T                                               &kp Y        &kp U         &kp I            &kp O          &kp P
 &hrml LGUI A  &hrml LSHFT S  &hrml LCTRL D  &hrml LALT F   &kp G                                               &kp H        &hrmr RALT J  &hrmr RCTRL K    &hrmr RSHFT L  &hjseco
-&kltl MOU Z   &kltl MAC X    &kltl RAI C    &kltl LOW V    &kp B                                               &kp N        &kltr LOW M   &kltr RAI COMMA  &kltr MAC DOT  &kltr MOU FSLH
+&kp Z         &kltl MAC X    &kltl RAI C    &kltl LOW V    &kp B                                               &kp N        &kltr LOW M   &kltr RAI COMMA  &kltr MAC DOT  &kp FSLH
               &kp TAB        &kp GLOBE      &lt SET LANG2  &lt MOV SPACE  &mt LSHFT LANG1        &lt LOW BSPC  &lt RAI RET                                 &kp GLOBE
             >;
         };
