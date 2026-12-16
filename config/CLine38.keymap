@@ -4,8 +4,6 @@
 #include <dt-bindings/zmk/pointing.h>
 #include <scroll-snap.dtsi>
 #include <input/processors.dtsi>
-#include <behaviors/naginata.dtsi>
-#include <input/processors/zmk-input-processor-keybind.dtsi>
 #include <dt-bindings/zmk/input_transform.h>
 #include <zephyr/dt-bindings/input/input-event-codes.h>
 #include <behaviors/rgbled_widget.dtsi>
@@ -19,19 +17,14 @@
 
 // レイヤー定義
 #define QWE 0
-#define WAK 1
-#define ONI 2
-#define NAG 3
-#define AMO 4
-#define CLI 5
-#define FMO 6
-#define MOU 7
-#define MOV 8
-#define LOW 9
-#define RAI 10
-#define MAC 11
-#define SET 12
-#define SCL 13
+#define AMO 1
+#define CLI 2
+#define MOV 3
+#define LOW 4
+#define RAI 5
+#define MAC 6
+#define SET 7
+#define SCL 8
 
 // layerの設定
 &lt {
@@ -39,22 +32,6 @@
     tapping-term-ms = <150>;  // tap < ms < hold 扱いになる
     quick-tap-ms = <170>;     // 秒数内にダブルタップすることで連続入力
     //require-prior-idle-ms = <0>;   // 修飾キー以外のキーと同時に押された場合（動作ではありません）、ホールドタップは常にタップに変換
-};
-
-// トラックボールジェスチャ
-/ {
-    zip_keybind_arrow: zip_keybind_keys {
-        compatible = "zmk,input-processor-keybind";
-        #input-processor-cells = <0>;
-        track_remainders;
-        bindings = <&kp RIGHT>,
-                  <&kp LEFT>,
-                  <&kp UP>,
-                  <&kp DOWN>;
-        tick = <40>;
-        wait-ms = <0>;
-        tap-ms = <10>;
-    };
 };
 
 // スクロールスナップ設定
@@ -76,13 +53,6 @@
         &zip_temp_layer AMO 10000
         &zip_xy_transform INPUT_TRANSFORM_X_INVERT
     >;
-    sound {
-        layers = <RAI>;
-        input-processors = <
-            &zip_xy_transform INPUT_TRANSFORM_X_INVERT
-            &zip_keybind_arrow
-        >;
-    };
     snipe {
         layers = <MOV>;
         input-processors = <
@@ -109,77 +79,11 @@
             &zip_scroll_snap
         >;
     };
-    mouse {
-       layers = <FMO>;
-       input-processors = <
-           &zip_xy_transform INPUT_TRANSFORM_X_INVERT
-       >;
-    };
 };
 
 / {
     combos {
         compatible = "zmk,combos";
-        // 薙刀式
-        combo_ng_on {
-            timeout-ms = <20>;
-            key-positions = <15 16>;
-            bindings = <&ng_on>;
-            layers = <QWE>;
-        };
-        combo_ng_off {
-            timeout-ms = <20>;
-            key-positions = <13 14>;
-            bindings = <&ng_off>;
-            layers = <QWE NAG>;
-        };
-        // wakasagi
-        combo_work_on {
-            timeout-ms = <20>;
-            key-positions = <26 27>;
-            bindings = <&to WAK>;
-            layers = <QWE>;
-        };
-        // oonishi
-        combo_oonishi_on {
-            timeout-ms = <20>;
-            key-positions = <27 28>;
-            bindings = <&to ONI>;
-            layers = <QWE>;
-        };
-        // デフォルトに移動
-        combo_qwerty_on {
-            timeout-ms = <20>;
-            key-positions = <22 23>;
-            bindings = <&to QWE>;
-            layers = <QWE WAK ONI>;
-        };
-        // マウスレイヤーに移動
-        combo_fix_mouse_r_on {
-            timeout-ms = <20>;
-            key-positions = <6 7 8>;
-            bindings = <&to FMO>;
-            layers = <QWE WAK ONI>;
-        };
-        combo_fix_mouse_r_off {
-            timeout-ms = <20>;
-            key-positions = <26 27 28>;
-            bindings = <&to QWE>;
-            layers = <FMO>;
-        };
-        combo_fix_mouse_l_on {
-            timeout-ms = <20>;
-            key-positions = <1 2 3>;
-            bindings = <&to FMO>;
-            layers = <QWE WAK ONI>;
-        };
-        combo_fix_mouse_l_off {
-            timeout-ms = <20>;
-            key-positions = <21 22 23>;
-            bindings = <&to QWE>;
-            layers = <FMO>;
-        };
-
         // ショートカット
         combo_LANG2 {
             timeout-ms = <20>;
@@ -228,36 +132,6 @@
             key-positions = <21 22>;
             bindings = <&kp ESC>;
             layers = <QWE WAK ONI>;
-        };
-        combo_prn {
-            timeout-ms = <20>;
-            key-positions = <16 17>;
-            bindings = <&JPRN2>;
-            layers = <LOW>;
-        };
-        combo_brc {
-            timeout-ms = <20>;
-            key-positions = <17 18>;
-            bindings = <&JBRC2>;
-            layers = <LOW>;
-        };
-        combo_cbr {
-            timeout-ms = <20>;
-            key-positions = <18 19>;
-            bindings = <&JCBR2>;
-            layers = <LOW>;
-        };
-        combo_law {
-            timeout-ms = <20>;
-            key-positions = <26 27>;
-            bindings = <&LAW>;
-            layers = <LOW>;
-        };
-        combo_raw {
-            timeout-ms = <20>;
-            key-positions = <27 28>;
-            bindings = <&RAW>;
-            layers = <LOW>;
         };
         combo_SET {
             timeout-ms = <20>;
@@ -370,21 +244,6 @@
             #binding-cells = <0>;
             bindings = <&macro_tap &kp MINUS>,
                        <&macro_tap &kp LS(DOT)>;
-        };
-        // naginata
-        ng_on: ng_on {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings
-                = <&macro_tap &kp LANGUAGE_1 &kp INTERNATIONAL_4 &to NAG>
-                ;
-        };
-        ng_off: ng_off {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings
-                = <&macro_tap &kp LANGUAGE_2 &kp INTERNATIONAL_5 &to QWE>
-                ;
         };
         // AMLを解除
         ea: exit_AML {
@@ -545,29 +404,6 @@
             hold-trigger-key-positions = <5 6 7 8 9 15 16 17 18 19 25 26 27 28 29 30 31 32 33 34 35 36 37>;
             hold-trigger-on-release;
         };
-        //mod-tap(薙刀式)の設定
-        nltl: nagi_layer_tap_left {
-            compatible = "zmk,behavior-hold-tap";
-            #binding-cells = <2>;
-            require-prior-idle-ms = <180>;
-            tapping-term-ms = <200>;
-            quick-tap-ms = <170>;
-            flavor = "balanced";
-            bindings = <&mo>, <&ng>;
-            hold-trigger-key-positions = <5 6 7 8 9 15 16 17 18 19 25 26 27 28 29 30 31 32 33 34 35 36 37>;
-            hold-trigger-on-release;
-        };
-        nltr: nagi_layer_tap_right {
-            compatible = "zmk,behavior-hold-tap";
-            #binding-cells = <2>;
-            require-prior-idle-ms = <180>;
-            tapping-term-ms = <200>;
-            quick-tap-ms = <170>;
-            flavor = "balanced";
-            bindings = <&mo>, <&ng>;
-            hold-trigger-key-positions = <0 1 2 3 4 10 11 12 13 14 20 21 22 23 24 30 31 32 33 34 35 36 37>;
-            hold-trigger-on-release;
-        };
         // layerの設定(文字を入力する場合)
         kltl: key_layer_tap_left {
             compatible = "zmk,behavior-hold-tap";
@@ -657,34 +493,6 @@
             >;
         };
 
-        WAKASAGI {
-            bindings = <
-&kp Q           &kp P            &kp R          &kp D          &kp C                                               &kp B        &kp K         &kp U          &kp Y          &kp X
-&hrml LGUI A    &hrml LSHFT T    &hrml LCTRL N  &hrml LALT S   &kp W                                               &kp M        &hrmr RALT H  &hrmr RCTRL E  &hrmr RSHFT I  &hrmr RGUI O
-&kltl MOU FSLH  &kltl MAC COMMA  &kltl RAI L    &kltl LOW G    &kp J                                               &kp F        &kltr LOW V   &wjseco        &kltr MAC Z    &kltr MOU DOT
-                &kp TAB          &kp GLOBE      &lt SET LANG2  &lt MOV SPACE  &mt LSHFT LANG1        &lt LOW BSPC  &lt RAI RET                               &kp GLOBE
-            >;
-        };
-
-        OONISHI {
-            bindings = <
-&kp Q         &kp L          &kp U          &kp COMMA      &kp DOT                                             &kp F        &kp W         &kp R          &kp Y          &kp P
-&hrml LGUI E  &hrml LSHFT I  &hrml LCTRL A  &hrml LALT O   &kp MINUS                                           &kp K        &hrmr RALT T  &hrmr RCTRL N  &hrmr RSHFT S  &hrmr RGUI H
-&kltl MOU Z   &kltl MAC X    &kltl LOW C    &kltl RAI V    &jseco                                              &kp G        &kltr LOW D   &kltr RAI M    &kltr MAC J    &kltr MOU B
-              &kp TAB        &kp GLOBE      &lt SET LANG2  &lt MOV SPACE  &mt LSHFT LANG1        &lt LOW BSPC  &lt RAI RET                               &kp GLOBE
-            >;
-        };
-
-
-        NAGINATA {
-            bindings = <
-&ng Q        &ng W        &ng E        &ng R        &ng T                                &ng Y      &ng U        &ng I            &ng O          &ng P
-&ng A        &ng S        &ng D        &ng F        &ng G                                &ng H      &ng J        &ng K            &ng L          &ng SEMI
-&nltl MOU Z  &nltl MAC X  &nltl RAI C  &nltl LOW V  &ng B                                &ng N      &nltr LOW M  &nltr RAI COMMA  &nltr MAC DOT  &nltr MOU FSLH
-             &mo MOU      &none        &mo RAI      &ng SPACE  &mo MOV     &lt LOW BSPC  &ng ENTER                                &none
-            >;
-        };
-
         AMOUSE {
              bindings = <
 &mdea LALT   &mdea LGUI   &moea MAC    &ea              &ea                                                       &ea            &ea          &moea MAC   &mdea LGUI  &mdea LALT
@@ -700,24 +508,6 @@
 &trans  &mkpea MB1  &trans  &trans  &trans                     &trans  &mkpea MB1  &trans  &trans  &trans
 &trans  &trans      &trans  &trans  &trans                     &trans  &trans      &trans  &trans  &trans
         &trans      &trans  &trans  &trans  &trans     &trans  &trans                      &trans
-            >;
-        };
-
-        FMOUSE {
-             bindings = <
-&kp LALT   &kp LGUI  &mo MAC   &none     &none                     &none  &none     &mo MAC   &kp RGUI  &kp RALT
-&kp LSHFT  &mkp MB1  &mo SCL   &mkp MB2  &none                     &none  &mkp MB1  &mo SCL   &mkp MB2  &kp RSHFT
-&kp LCTRL  &mkp MB4  &mkp MB3  &mkp MB5  &none                     &none  &mkp MB4  &mkp MB3  &mkp MB5  &kp RCTRL
-           &none     &none     &none     &none  &none       &none  &none                      &none
-            >;
-        };
-
-        MOUSE {
-            bindings = <
-&kp LC(Z)  &kp LC(V)     &kp LC(C)     &kp LC(X)    &kp LC(Y)                        &kp LC(Z)     &kp LC(X)    &kp LC(C)     &kp LC(V)    &kp LC(Y)
-&kp RET    &kp LEFT      &kp UP        &kp DOWN     &kp RIGHT                        &kp LEFT      &kp DOWN     &kp UP        &kp RIGHT    &kp RET
-&kp BSPC   &kp LS(HOME)  &kp LC(HOME)  &kp LC(END)  &kp LS(END)                      &kp LS(HOME)  &kp LC(END)  &kp LC(HOME)  &kp LS(END)  &kp BSPC
-           &none         &none         &none        &none        &none        &none  &mo MOV                                    &none
             >;
         };
 
@@ -750,9 +540,9 @@
 
         MACRO {
             bindings = <
-&kp LA(F4)        &LCA_TAB           &LA_TAB          &kp LG(T)      &kp LG(TAB)                           &kp LS(LC(ESC))  &msc LC(SCRL_UP)  &msc LC(SCRL_DOWN)  &LCA_TAB  &kp LC(LA(DEL))
-&kp LG(LS(LEFT))  &kp LG(LS(RIGHT))  &kp LS(LC(TAB))  &kp LC(TAB)    &kp LG(LA(D))                         &kp LG(TAB)      &LCG_L            &LCG_R              &LCG_D    &LCG_F4
-&none             &none              &none            &none          &none                                 &none            &none             &none               &none     &none
+&kp LA(F4)        &LCA_TAB           &LA_TAB          &kp LG(T)      &kp LG(TAB)                           &kp LS(LC(ESC))  &msc LC(SCRL_UP)  &msc LC(SCRL_DOWN)  &LCA_TAB     &kp LC(LA(DEL))
+&kp LG(LS(LEFT))  &kp LG(LS(RIGHT))  &kp LS(LC(TAB))  &kp LC(TAB)    &kp LG(LA(D))                         &kp LG(TAB)      &LCG_L            &LCG_R              &LCG_D       &LCG_F4
+&none             &kp LS(HOME)       &kp LC(HOME)     &kp LC(END)    &kp LS(END)                           &kp LS(HOME)     &kp LC(END)       &kp LC(HOME)        &kp LS(END)  &kp BSPC
                   &none              &none            &none          &none          &none           &none  &none                                                  &none
             >;
         };
