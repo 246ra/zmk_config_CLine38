@@ -21,7 +21,7 @@ layers:
   - {t: K, h: RCTRL}
   - {t: L, h: RSHFT}
   - {t: ;, h: RGUI, s: ''''}
-  - {t: Z, h: MOUSE}
+  - Z
   - {t: X, h: MACRO}
   - {t: C, h: RAISE}
   - {t: V, h: LOWER}
@@ -30,7 +30,7 @@ layers:
   - {t: M, h: LOWER}
   - {t: ',', h: RAISE}
   - {t: ., h: MACRO}
-  - {t: /, h: MOUSE}
+  - /
   - TAB
   - GLOBE
   - {t: LANG2, h: SETUP}
@@ -39,142 +39,25 @@ layers:
   - {t: BSPC, h: LOWER}
   - {t: RET, h: RAISE}
   - GLOBE
-  WAKASAGI:
-  - Q
-  - P
-  - R
-  - D
-  - C
-  - B
-  - K
-  - U
-  - Y
-  - X
-  - {t: A, h: LGUI}
-  - {t: T, h: LSHFT}
-  - {t: N, h: LCTRL}
-  - {t: S, h: LALT}
-  - W
-  - M
-  - {t: H, h: RALT}
-  - {t: E, h: RCTRL}
-  - {t: I, h: RSHFT}
-  - {t: O, h: RGUI}
-  - {t: /, h: MOUSE}
-  - {t: ',', h: MACRO}
-  - {t: L, h: RAISE}
-  - {t: G, h: LOWER}
-  - J
-  - F
-  - {t: V, h: LOWER}
-  - {t: ;, h: RAISE, s: ''''}
-  - {t: Z, h: MACRO}
-  - {t: ., h: MOUSE}
-  - TAB
-  - GLOBE
-  - {t: LANG2, h: SETUP}
-  - {t: SPACE, h: MOVE}
-  - {t: LANG1, h: LSHFT}
-  - {t: BSPC, h: LOWER}
-  - {t: RET, h: RAISE}
-  - GLOBE
-  OONISHI:
-  - Q
-  - L
-  - U
-  - ','
-  - .
-  - F
-  - W
-  - R
-  - Y
-  - P
-  - {t: E, h: LGUI}
-  - {t: I, h: LSHFT}
-  - {t: A, h: LCTRL}
-  - {t: O, h: LALT}
-  - '-'
-  - K
-  - {t: T, h: RALT}
-  - {t: N, h: RCTRL}
-  - {t: S, h: RSHFT}
-  - {t: H, h: RGUI}
-  - {t: Z, h: MOUSE}
-  - {t: X, h: MACRO}
-  - {t: C, h: LOWER}
-  - {t: V, h: RAISE}
-  - {t: ;, s: ''''}
-  - G
-  - {t: D, h: LOWER}
-  - {t: M, h: RAISE}
-  - {t: J, h: MACRO}
-  - {t: B, h: MOUSE}
-  - TAB
-  - GLOBE
-  - {t: LANG2, h: SETUP}
-  - {t: SPACE, h: MOVE}
-  - {t: LANG1, h: LSHFT}
-  - {t: BSPC, h: LOWER}
-  - {t: RET, h: RAISE}
-  - GLOBE
-  NAGINATA:
-  - '&ng Q'
-  - '&ng W'
-  - '&ng E'
-  - '&ng R'
-  - '&ng T'
-  - '&ng Y'
-  - '&ng U'
-  - '&ng I'
-  - '&ng O'
-  - '&ng P'
-  - '&ng A'
-  - '&ng S'
-  - '&ng D'
-  - '&ng F'
-  - '&ng G'
-  - '&ng H'
-  - '&ng J'
-  - '&ng K'
-  - '&ng L'
-  - '&ng SEMI'
-  - {t: '&ng Z', h: MOUSE}
-  - {t: '&ng X', h: MACRO}
-  - {t: '&ng C', h: RAISE}
-  - {t: '&ng V', h: LOWER}
-  - '&ng B'
-  - '&ng N'
-  - {t: '&ng M', h: LOWER}
-  - {t: '&ng COMMA', h: RAISE}
-  - {t: '&ng DOT', h: MACRO}
-  - {t: '&ng FSLH', h: MOUSE}
-  - MOUSE
-  - ''
-  - RAISE
-  - '&ng SPACE'
-  - MOVE
-  - {t: BSPC, h: LOWER}
-  - '&ng ENTER'
-  - ''
   AMOUSE:
   - '&mdea LALT'
   - '&mdea LGUI'
-  - '&moea 11'
+  - '&moea 6'
   - '&ea'
   - '&ea'
   - '&ea'
   - '&ea'
-  - '&moea 11'
+  - '&moea 6'
   - '&mdea LGUI'
   - '&mdea LALT'
   - '&mdea LSHFT'
   - '&cmkpea MB1'
-  - '&moea 13'
+  - '&moea 8'
   - '&mkpea MB2'
   - '&ea'
   - '&ea'
   - '&cmkpea MB1'
-  - '&moea 13'
+  - '&moea 8'
   - '&mkpea MB2'
   - '&mdea RSHFT'
   - '&mdea LCTRL'
@@ -189,11 +72,11 @@ layers:
   - '&mdea RCTRL'
   - '&kpea TAB'
   - '&kpea GLOBE'
-  - {t: '&kpea LANG2', h: '&moea 12'}
-  - {t: '&kpea SPACE', h: '&moea 8'}
+  - {t: '&kpea LANG2', h: '&moea 7'}
+  - {t: '&kpea SPACE', h: '&moea 3'}
   - {t: '&kpea LANG1', h: '&moea LSHFT'}
-  - {t: '&kpea BSPC', h: '&moea 9'}
-  - {t: '&kpea RET', h: '&moea 10'}
+  - {t: '&kpea BSPC', h: '&moea 4'}
+  - {t: '&kpea RET', h: '&moea 5'}
   - GLOBE
   CLICK:
   - {t: ▽, type: trans}
@@ -234,47 +117,6 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  FMOUSE: [LALT, LGUI, MACRO, '', '', '', '', MACRO, RGUI, RALT, LSHFT, '&mkp MB1', SCROLL, '&mkp MB2', '', '', '&mkp MB1', SCROLL, '&mkp MB2', RSHFT, LCTRL, '&mkp
-      MB4', '&mkp MB3', '&mkp MB5', '', '', '&mkp MB4', '&mkp MB3', '&mkp MB5', RCTRL, '', '', '', '', '', '', '', '']
-  MOUSE:
-  - Ctl+Z
-  - Ctl+V
-  - Ctl+C
-  - Ctl+X
-  - Ctl+Y
-  - Ctl+Z
-  - Ctl+X
-  - Ctl+C
-  - Ctl+V
-  - Ctl+Y
-  - RET
-  - LEFT
-  - UP
-  - DOWN
-  - RIGHT
-  - LEFT
-  - DOWN
-  - UP
-  - RIGHT
-  - RET
-  - {t: BSPC, type: held}
-  - Sft+HOME
-  - Ctl+HOME
-  - Ctl+END
-  - Sft+END
-  - Sft+HOME
-  - Ctl+END
-  - Ctl+HOME
-  - Sft+END
-  - BSPC
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - MOVE
-  - ''
   MOVE:
   - ESC
   - INS
@@ -414,15 +256,15 @@ layers:
   - '&LCG_D'
   - '&LCG_F4'
   - ''
-  - {type: held}
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
+  - {t: Sft+HOME, type: held}
+  - Ctl+HOME
+  - Ctl+END
+  - Sft+END
+  - Sft+HOME
+  - Ctl+END
+  - Ctl+HOME
+  - Sft+END
+  - BSPC
   - ''
   - ''
   - ''
@@ -470,115 +312,35 @@ layers:
   - '&bootloader'
   - ''
   - '&sys_reset'
-  SCROLL:
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - {type: held}
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
+  SCROLL: ['', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
 combos:
-- p: [15, 16]
-  k: '&ng_on'
-  l: [default]
-- p: [13, 14]
-  k: '&ng_off'
-  l: [default, NAGINATA]
-- p: [26, 27]
-  k: {t: WAKASAGI, h: toggle}
-  l: [default]
-- p: [27, 28]
-  k: {t: OONISHI, h: toggle}
-  l: [default]
-- p: [22, 23]
-  k: {t: default, h: toggle}
-  l: [default, WAKASAGI, OONISHI]
-- p: [6, 7, 8]
-  k: {t: FMOUSE, h: toggle}
-  l: [default, WAKASAGI, OONISHI]
-- p: [26, 27, 28]
-  k: {t: default, h: toggle}
-  l: [FMOUSE]
-- p: [1, 2, 3]
-  k: {t: FMOUSE, h: toggle}
-  l: [default, WAKASAGI, OONISHI]
-- p: [21, 22, 23]
-  k: {t: default, h: toggle}
-  l: [FMOUSE]
 - p: [12, 13]
   k: LANG2
-  l: [default, WAKASAGI, OONISHI]
+  l: [default]
 - p: [16, 17]
   k: LANG1
-  l: [default, WAKASAGI, OONISHI]
+  l: [default]
 - p: [13, 16]
   k: '&caps_word'
-  l: [default, WAKASAGI, OONISHI]
+  l: [default]
 - p: [11, 12]
   k: TAB
-  l: [default, WAKASAGI, OONISHI]
+  l: [default]
 - p: [7, 8]
   k: BSPC
-  l: [default, WAKASAGI, OONISHI]
+  l: [default]
 - p: [6, 7]
   k: DEL
-  l: [default, WAKASAGI, OONISHI]
+  l: [default]
 - p: [27, 28]
   k: RET
-  l: [default, WAKASAGI, OONISHI]
+  l: [default]
 - p: [21, 22]
   k: ESC
-  l: [default, WAKASAGI, OONISHI]
-- p: [16, 17]
-  k: '&JPRN2'
-  l: [LOWER]
-- p: [17, 18]
-  k: '&JBRC2'
-  l: [LOWER]
-- p: [18, 19]
-  k: '&JCBR2'
-  l: [LOWER]
-- p: [26, 27]
-  k: '&LAW'
-  l: [LOWER]
-- p: [27, 28]
-  k: '&RAW'
-  l: [LOWER]
+  l: [default]
 - p: [26, 27]
   k: SETUP
-  l: [default, WAKASAGI, OONISHI, NAGINATA]
+  l: [default]
 - p: [22, 23]
   k: SETUP
-  l: [default, WAKASAGI, OONISHI, NAGINATA]
+  l: [default]
