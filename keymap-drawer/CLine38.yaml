@@ -11,574 +11,270 @@ layers:
   - I
   - O
   - P
-  - {t: A, h: LGUI}
-  - {t: S, h: LSHFT}
-  - {t: D, h: LCTRL}
-  - {t: F, h: LALT}
+  - {t: A, h: LCTRL}
+  - S
+  - D
+  - F
   - G
   - H
-  - {t: J, h: RALT}
-  - {t: K, h: RCTRL}
-  - {t: L, h: RSHFT}
-  - {t: ;, h: RGUI, s: ''''}
-  - {t: Z, h: MOUSE}
-  - {t: X, h: MACRO}
-  - {t: C, h: RAISE}
-  - {t: V, h: LOWER}
+  - J
+  - K
+  - L
+  - {t: '-', h: RSFT}
+  - {t: Z, h: LSFT}
+  - X
+  - C
+  - V
   - B
   - N
-  - {t: M, h: LOWER}
-  - {t: ',', h: RAISE}
-  - {t: ., h: MACRO}
-  - {t: /, h: MOUSE}
-  - TAB
-  - GLOBE
-  - {t: LANG2, h: SETUP}
-  - {t: SPACE, h: MOVE}
-  - {t: LANG1, h: LSHFT}
-  - {t: BSPC, h: LOWER}
-  - {t: RET, h: RAISE}
-  - GLOBE
-  WAKASAGI:
-  - Q
-  - P
-  - R
-  - D
-  - C
-  - B
-  - K
-  - U
-  - Y
-  - X
-  - {t: A, h: LGUI}
-  - {t: T, h: LSHFT}
-  - {t: N, h: LCTRL}
-  - {t: S, h: LALT}
-  - W
   - M
-  - {t: H, h: RALT}
-  - {t: E, h: RCTRL}
-  - {t: I, h: RSHFT}
-  - {t: O, h: RGUI}
-  - {t: /, h: MOUSE}
-  - {t: ',', h: MACRO}
-  - {t: L, h: RAISE}
-  - {t: G, h: LOWER}
-  - J
-  - F
-  - {t: V, h: LOWER}
-  - {t: ;, h: RAISE, s: ''''}
-  - {t: Z, h: MACRO}
-  - {t: ., h: MOUSE}
-  - TAB
-  - GLOBE
-  - {t: LANG2, h: SETUP}
-  - {t: SPACE, h: MOVE}
-  - {t: LANG1, h: LSHFT}
-  - {t: BSPC, h: LOWER}
-  - {t: RET, h: RAISE}
-  - GLOBE
-  OONISHI:
-  - Q
-  - L
-  - U
   - ','
   - .
-  - F
-  - W
-  - R
-  - Y
-  - P
-  - {t: E, h: LGUI}
-  - {t: I, h: LSHFT}
-  - {t: A, h: LCTRL}
-  - {t: O, h: LALT}
-  - '-'
-  - K
-  - {t: T, h: RALT}
-  - {t: N, h: RCTRL}
-  - {t: S, h: RSHFT}
-  - {t: H, h: RGUI}
-  - {t: Z, h: MOUSE}
-  - {t: X, h: MACRO}
-  - {t: C, h: LOWER}
-  - {t: V, h: RAISE}
-  - {t: ;, s: ''''}
-  - G
-  - {t: D, h: LOWER}
-  - {t: M, h: RAISE}
-  - {t: J, h: MACRO}
-  - {t: B, h: MOUSE}
-  - TAB
-  - GLOBE
-  - {t: LANG2, h: SETUP}
-  - {t: SPACE, h: MOVE}
-  - {t: LANG1, h: LSHFT}
-  - {t: BSPC, h: LOWER}
-  - {t: RET, h: RAISE}
-  - GLOBE
-  NAGINATA:
-  - '&ng Q'
-  - '&ng W'
-  - '&ng E'
-  - '&ng R'
-  - '&ng T'
-  - '&ng Y'
-  - '&ng U'
-  - '&ng I'
-  - '&ng O'
-  - '&ng P'
-  - '&ng A'
-  - '&ng S'
-  - '&ng D'
-  - '&ng F'
-  - '&ng G'
-  - '&ng H'
-  - '&ng J'
-  - '&ng K'
-  - '&ng L'
-  - '&ng SEMI'
-  - {t: '&ng Z', h: MOUSE}
-  - {t: '&ng X', h: MACRO}
-  - {t: '&ng C', h: RAISE}
-  - {t: '&ng V', h: LOWER}
-  - '&ng B'
-  - '&ng N'
-  - {t: '&ng M', h: LOWER}
-  - {t: '&ng COMMA', h: RAISE}
-  - {t: '&ng DOT', h: MACRO}
-  - {t: '&ng FSLH', h: MOUSE}
-  - MOUSE
-  - ''
-  - RAISE
-  - '&ng SPACE'
-  - MOVE
-  - {t: BSPC, h: LOWER}
-  - '&ng ENTER'
-  - ''
-  AMOUSE:
-  - '&mdea LALT'
-  - '&mdea LGUI'
-  - '&moea 11'
-  - '&ea'
-  - '&ea'
-  - '&ea'
-  - '&ea'
-  - '&moea 11'
-  - '&mdea LGUI'
-  - '&mdea LALT'
-  - '&mdea LSHFT'
-  - '&cmkpea MB1'
-  - '&moea 13'
-  - '&mkpea MB2'
-  - '&ea'
-  - '&ea'
-  - '&cmkpea MB1'
-  - '&moea 13'
-  - '&mkpea MB2'
-  - '&mdea RSHFT'
-  - '&mdea LCTRL'
-  - '&mkpea MB4'
-  - '&mkpea MB3'
-  - '&mkpea MB5'
-  - '&ea'
-  - '&ea'
-  - '&mkpea MB4'
-  - '&mkpea MB3'
-  - '&mkpea MB5'
-  - '&mdea RCTRL'
-  - '&kpea TAB'
-  - '&kpea GLOBE'
-  - {t: '&kpea LANG2', h: '&moea 12'}
-  - {t: '&kpea SPACE', h: '&moea 8'}
-  - {t: '&kpea LANG1', h: '&moea LSHFT'}
-  - {t: '&kpea BSPC', h: '&moea 9'}
-  - {t: '&kpea RET', h: '&moea 10'}
-  - GLOBE
-  CLICK:
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - '&mkpea MB1'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - '&mkpea MB1'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  FMOUSE: [LALT, LGUI, MACRO, '', '', '', '', MACRO, RGUI, RALT, LSHFT, '&mkp MB1', SCROLL, '&mkp MB2', '', '', '&mkp MB1', SCROLL, '&mkp MB2', RSHFT, LCTRL, '&mkp
-      MB4', '&mkp MB3', '&mkp MB5', '', '', '&mkp MB4', '&mkp MB3', '&mkp MB5', RCTRL, '', '', '', '', '', '', '', '']
-  MOUSE:
-  - Ctl+Z
-  - Ctl+V
-  - Ctl+C
-  - Ctl+X
-  - Ctl+Y
-  - Ctl+Z
-  - Ctl+X
-  - Ctl+C
-  - Ctl+V
-  - Ctl+Y
+  - SCROLL
+  - LGUI
+  - LALT
+  - {t: INT MUHENKAN, h: MOUSE}
+  - {t: SPACE, h: '1'}
+  - {t: INT HENKAN, h: LSFT}
   - RET
-  - LEFT
-  - UP
-  - DOWN
-  - RIGHT
-  - LEFT
-  - DOWN
-  - UP
-  - RIGHT
-  - RET
-  - {t: BSPC, type: held}
-  - Sft+HOME
-  - Ctl+HOME
-  - Ctl+END
-  - Sft+END
-  - Sft+HOME
-  - Ctl+END
-  - Ctl+HOME
-  - Sft+END
-  - BSPC
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - MOVE
-  - ''
-  MOVE:
-  - ESC
-  - INS
-  - INT5
-  - INT4
-  - ''
-  - ''
-  - APP
   - BSPC
   - DEL
-  - Ctl+BSPC
-  - {t: TAB, h: LGUI}
-  - {t: Sft+TAB, h: LSHFT}
-  - {t: ESC, h: LCTRL}
-  - {t: '`', h: LALT}
-  - '&caps_word'
-  - LEFT
-  - DOWN
-  - UP
-  - RIGHT
-  - RET
-  - PSCRN
-  - Gui+Sft+S
-  - Ctl+T
-  - Ctl+I
-  - Ctl+O
-  - HOME
-  - PG DN
-  - PG UP
-  - END
-  - '`'
-  - TAB
-  - GLOBE
-  - {t: LANG2, h: SETUP}
-  - {t: SPACE, h: MOVE, type: held}
-  - {t: LANG1, h: LSHFT}
-  - {t: DEL, h: SETUP}
-  - {t: SPACE, h: MACRO}
-  - GLOBE
-  LOWER:
-  - Sft+1
-  - '['
-  - Sft+3
-  - Sft+4
-  - Sft+5
-  - '='
-  - Sft+6
-  - Sft+'
-  - Sft+8
-  - Sft+9
-  - '{'
-  - _
-  - '-'
-  - INT1
-  - /
-  - <
-  - Sft+8
-  - ']'
-  - Sft+]
-  - '&'
+  '1':
+  - ^
+  - '7'
+  - '8'
+  - '9'
+  - '@'
+  - (
+  - )
+  - '"'
+  - ;
+  - '!'
   - +
+  - '4'
+  - '5'
+  - '6'
+  - '#'
+  - '['
+  - ']'
+  - ''''
   - ':'
-  - Sft+INT1
-  - {t: Sft+INT3, type: held}
   - '?'
-  - '>'
-  - Sft+9
-  - {t: '#', s: Sft+#}
-  - Sft+#
-  - {t: '@', s: '&'}
-  - ''
-  - ''
-  - DEL
-  - {t: RET, h: MACRO}
-  - {t: BSPC, h: SETUP}
-  - ''
-  - ''
-  - ''
-  RAISE:
-  - F1
-  - F2
-  - F3
-  - F4
-  - F5
-  - F6
+  - '*'
+  - '1'
+  - '2'
+  - '3'
+  - _
+  - /
+  - \
+  - '&'
+  - '|'
+  - '%'
+  - '0'
+  - .
+  - ','
+  - {type: held}
+  - {t: ▽, type: trans}
+  - RET
+  - BSPC
+  - $
+  MOUSE:
+  - {t: ▽, type: trans}
   - F7
   - F8
   - F9
   - F10
-  - '1'
-  - '2'
-  - '3'
-  - '4'
-  - '5'
-  - '6'
-  - '7'
-  - '8'
-  - '9'
-  - '0'
-  - ':'
-  - '-'
-  - {t: Sft+', type: held}
-  - /
-  - Sft+5
-  - ''
-  - INT1
-  - '&'
+  - Ctl+Y
+  - Ctl+C
+  - Ctl+V
+  - Ctl+X
+  - Ctl+P
+  - {t: ▽, type: trans}
+  - F4
+  - F5
+  - F6
   - F11
+  - Ctl+Z
+  - '&mkp MB1'
+  - UP ARROW
+  - '&mkp MB2'
+  - Ctl+F
+  - {t: ▽, type: trans}
+  - F1
+  - F2
+  - F3
   - F12
-  - ''
-  - ''
-  - DEL
-  - {t: RET, h: MACRO}
-  - {t: BSPC, h: SETUP}
-  - ''
-  - ''
-  - ''
-  MACRO:
-  - Alt+F4
-  - '&LCA_TAB'
-  - '&LA_TAB'
-  - Gui+T
-  - Gui+TAB
-  - Sft+Ctl+ESC
-  - '&msc LC(SCRL_UP)'
-  - '&msc LC(SCRL_DOWN)'
-  - '&LCA_TAB'
-  - Ctl+Alt+DEL
-  - Gui+Sft+LEFT
-  - Gui+Sft+RIGHT
-  - Sft+Ctl+TAB
-  - Ctl+TAB
-  - Gui+Alt+D
-  - Gui+TAB
-  - '&LCG_L'
-  - '&LCG_R'
-  - '&LCG_D'
-  - '&LCG_F4'
-  - ''
+  - Ctl+A
+  - LEFT ARROW
+  - DOWN ARROW
+  - RIGHT ARROW
+  - HOME
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {type: held}
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  SETUP:
-  - MUTE
-  - PP
-  - ''
-  - OUT USB
-  - LCAPS
-  - CAPS
-  - OUT USB
-  - {t: BT, h: '0'}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - RET
+  - BSPC
+  - ESC
+  SCROLL:
+  - BT CLR
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - BT CLR ALL
+  - {t: BT, h: '4'}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: BT, h: '1'}
   - {t: BT, h: '2'}
-  - VOL UP
-  - NEXT
-  - BRI UP
-  - '&ind_bat'
-  - LNLCK
-  - KP NUM
-  - '&ind_bat'
   - {t: BT, h: '3'}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: BT, h: '0'}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&studio_unlock'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  '4':
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: BT, h: '4'}
-  - {t: BT, h: '5'}
-  - VOL DN
-  - PREV
-  - BRI DN
-  - '&ind_con'
-  - LSLCK
-  - SLCK
-  - '&ind_con'
-  - ''
-  - BT CLR
-  - BT CLR ALL
-  - '&sys_reset'
-  - ''
-  - {type: held}
-  - ''
-  - '&bootloader'
-  - '&bootloader'
-  - ''
-  - '&sys_reset'
-  SCROLL:
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - {type: held}
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: BT, h: '1'}
+  - {t: BT, h: '2'}
+  - {t: BT, h: '3'}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: BT, h: '0'}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  '5':
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  '6':
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
 combos:
-- p: [15, 16]
-  k: '&ng_on'
-  l: [default]
-- p: [13, 14]
-  k: '&ng_off'
-  l: [default, NAGINATA]
-- p: [26, 27]
-  k: {t: WAKASAGI, h: toggle}
-  l: [default]
-- p: [27, 28]
-  k: {t: OONISHI, h: toggle}
-  l: [default]
-- p: [22, 23]
-  k: {t: default, h: toggle}
-  l: [default, WAKASAGI, OONISHI]
-- p: [6, 7, 8]
-  k: {t: FMOUSE, h: toggle}
-  l: [default, WAKASAGI, OONISHI]
-- p: [26, 27, 28]
-  k: {t: default, h: toggle}
-  l: [FMOUSE]
-- p: [1, 2, 3]
-  k: {t: FMOUSE, h: toggle}
-  l: [default, WAKASAGI, OONISHI]
-- p: [21, 22, 23]
-  k: {t: default, h: toggle}
-  l: [FMOUSE]
 - p: [12, 13]
-  k: LANG2
-  l: [default, WAKASAGI, OONISHI]
-- p: [16, 17]
-  k: LANG1
-  l: [default, WAKASAGI, OONISHI]
-- p: [13, 16]
-  k: '&caps_word'
-  l: [default, WAKASAGI, OONISHI]
-- p: [11, 12]
   k: TAB
-  l: [default, WAKASAGI, OONISHI]
-- p: [7, 8]
-  k: BSPC
-  l: [default, WAKASAGI, OONISHI]
-- p: [6, 7]
-  k: DEL
-  l: [default, WAKASAGI, OONISHI]
-- p: [27, 28]
-  k: RET
-  l: [default, WAKASAGI, OONISHI]
-- p: [21, 22]
-  k: ESC
-  l: [default, WAKASAGI, OONISHI]
-- p: [16, 17]
-  k: '&JPRN2'
-  l: [LOWER]
-- p: [17, 18]
-  k: '&JBRC2'
-  l: [LOWER]
-- p: [18, 19]
-  k: '&JCBR2'
-  l: [LOWER]
-- p: [26, 27]
-  k: '&LAW'
-  l: [LOWER]
-- p: [27, 28]
-  k: '&RAW'
-  l: [LOWER]
-- p: [26, 27]
-  k: SETUP
-  l: [default, WAKASAGI, OONISHI, NAGINATA]
-- p: [22, 23]
-  k: SETUP
-  l: [default, WAKASAGI, OONISHI, NAGINATA]
+- p: [11, 12]
+  k: Sft+TAB
