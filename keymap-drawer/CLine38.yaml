@@ -549,16 +549,19 @@ combos:
 - p: [11, 12]
   k: TAB
   l: [default, WAKASAGI, OONISHI]
+- p: [17, 18]
+  k: TAB
+  l: [default, WAKASAGI, OONISHI]
 - p: [7, 8]
   k: BSPC
   l: [default, WAKASAGI, OONISHI]
 - p: [6, 7]
   k: DEL
   l: [default, WAKASAGI, OONISHI]
-- p: [27, 28]
+- p: [28, 29]
   k: RET
   l: [default, WAKASAGI, OONISHI]
-- p: [21, 22]
+- p: [20, 21]
   k: ESC
   l: [default, WAKASAGI, OONISHI]
 - p: [16, 17]
@@ -576,9 +579,9 @@ combos:
 - p: [27, 28]
   k: '&RAW'
   l: [LOWER]
-- p: [26, 27]
+- p: [27, 28]
   k: SETUP
   l: [default, WAKASAGI, OONISHI, NAGINATA]
-- p: [22, 23]
+- p: [21, 22]
   k: SETUP
   l: [default, WAKASAGI, OONISHI, NAGINATA]
