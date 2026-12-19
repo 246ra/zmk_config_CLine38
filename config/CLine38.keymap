@@ -204,6 +204,12 @@
             bindings = <&kp TAB>;
             layers = <QWE WAK ONI>;
         };
+        combo_tab2 {
+            timeout-ms = <10>;
+            key-positions = <17 18>;
+            bindings = <&kp TAB>;
+            layers = <QWE WAK ONI>;
+        };
         combo_bs {
             timeout-ms = <10>;
             key-positions = <7 8>;
@@ -218,13 +224,13 @@
         };
         combo_ent {
             timeout-ms = <10>;
-            key-positions = <27 28>;
+            key-positions = <28 29>;
             bindings = <&kp RET>;    
             layers = <QWE WAK ONI>;
         };
         combo_esc {
             timeout-ms = <10>;
-            key-positions = <21 22>;
+            key-positions = <20 21>;
             bindings = <&kp ESC>;
             layers = <QWE WAK ONI>;
         };
@@ -260,13 +266,13 @@
         };
         combo_SET {
             timeout-ms = <20>;
-            key-positions = <26 27>;
+            key-positions = <27 28>;
             bindings = <&mo SET>;
             layers = <QWE WAK ONI NAG>;
         };
         combo_SET2 {
             timeout-ms = <20>;
-            key-positions = <22 23>;
+            key-positions = <21 22>;
             bindings = <&mo SET>;
             layers = <QWE WAK ONI NAG>;
         };
