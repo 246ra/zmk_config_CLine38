@@ -6,6 +6,9 @@ config ZMK_KEYBOARD_NAME
 config ZMK_BLE
     default y
 
+config ZMK_USB
+    default y
+
 config ZMK_SPLIT_ROLE_CENTRAL
     default y
 
@@ -30,9 +33,6 @@ config NFCT_PINS_AS_GPIOS
     default y
 
 config ZMK_SPLIT
-    default y
-
-config ZMK_USB
     default y
 
 config RGBLED_WIDGET_BATTERY_LEVEL_HIGH
