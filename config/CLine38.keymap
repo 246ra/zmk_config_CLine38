@@ -74,6 +74,7 @@
     input-processors = <
         &zip_temp_layer AMO 10000
         &zip_xy_transform INPUT_TRANSFORM_X_INVERT
+        &zip_xy_scaler 1 2
     >;
     sound {
         layers = <RAI>;
@@ -86,7 +87,7 @@
         layers = <MOV>;
         input-processors = <
             &zip_xy_transform INPUT_TRANSFORM_X_INVERT
-            &zip_xy_scaler 1 2
+            &zip_xy_scaler 1 6
             &zip_temp_layer AMO 10000
         >;
     };
@@ -112,6 +113,7 @@
        layers = <FMO>;
        input-processors = <
            &zip_xy_transform INPUT_TRANSFORM_X_INVERT
+           &zip_xy_scaler 1 2
        >;
     };
 };
