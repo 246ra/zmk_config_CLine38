@@ -558,6 +558,12 @@ combos:
 - p: [11, 12]
   k: ESC
   l: [default, WAKASAGI, OONISHI]
+- p: [0, 1]
+  k: SETUP
+  l: [default, WAKASAGI, OONISHI]
+- p: [8, 9]
+  k: SETUP
+  l: [default, WAKASAGI, OONISHI]
 - p: [16, 17]
   k: '&JPRN2'
   l: [LOWER]
