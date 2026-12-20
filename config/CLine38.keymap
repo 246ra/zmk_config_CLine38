@@ -137,14 +137,14 @@
         // wakasagi
         combo_work_on {
             timeout-ms = <20>;
-            key-positions = <26 27>;
+            key-positions = <25 26>;
             bindings = <&to WAK>;
             layers = <QWE>;
         };
         // oonishi
         combo_oonishi_on {
             timeout-ms = <20>;
-            key-positions = <27 28>;
+            key-positions = <26 27>;
             bindings = <&to ONI>;
             layers = <QWE>;
         };
