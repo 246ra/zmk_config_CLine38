@@ -435,10 +435,10 @@ layers:
   - MUTE
   - PP
   - ''
-  - OUT USB
+  - OUT TOG
   - LCAPS
   - CAPS
-  - OUT USB
+  - OUT TOG
   - {t: BT, h: '0'}
   - {t: BT, h: '1'}
   - {t: BT, h: '2'}
