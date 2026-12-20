@@ -559,10 +559,10 @@ combos:
   k: ESC
   l: [default, WAKASAGI, OONISHI]
 - p: [0, 1]
-  k: SETUP
+  k: GLOBE
   l: [default, WAKASAGI, OONISHI]
 - p: [8, 9]
-  k: SETUP
+  k: GLOBE
   l: [default, WAKASAGI, OONISHI]
 - p: [16, 17]
   k: '&JPRN2'
