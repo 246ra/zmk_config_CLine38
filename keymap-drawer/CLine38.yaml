@@ -516,10 +516,10 @@ combos:
 - p: [13, 14]
   k: '&ng_off'
   l: [default, NAGINATA]
-- p: [26, 27]
+- p: [25, 26]
   k: {t: WAKASAGI, h: toggle}
   l: [default]
-- p: [27, 28]
+- p: [26, 27]
   k: {t: OONISHI, h: toggle}
   l: [default]
 - p: [22, 23]
