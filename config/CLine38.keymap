@@ -81,6 +81,9 @@
     track-remainders;          // Track fractional movements
 };
 
+/* input-listener の設定を役割ごとに分岐 */
+#if IS_ENABLED(CONFIG_ZMK_SPLIT_ROLE_CENTRAL)
+/* Central（親機）でのみ有効にしたい入力プロセッサ */
 // 慣性スクロール
 / {
     scroll_inertia_v: scroll_inertia_v {
@@ -145,6 +148,7 @@
        >;
     };
 };
+#endif
 
 / {
     combos {
