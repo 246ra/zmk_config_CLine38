@@ -63,7 +63,7 @@
     xy-threshold = <5 8>;
 
     require-n-samples = <10>;
-    immediate-snap-threshold = <500>;
+    immediate-snap-threshold = <800>;
     lock-duration-ms = <200>;
     lock-for-next-n-events = <10>;
     idle-reset-timeout-ms = <200>;
