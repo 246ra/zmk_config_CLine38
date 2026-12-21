@@ -81,21 +81,6 @@
     track-remainders;         // Track fractional movements
 };
 
-/* input-listener の設定を役割ごとに分岐 */
-#if IS_ENABLED(CONFIG_ZMK_SPLIT_ROLE_CENTRAL)
-/* Central（親機）でのみ有効にしたい入力プロセッサ */
-// 慣性スクロール
-/ {
-    scroll_inertia_v: scroll_inertia_v {
-        compatible = "zmk,input-processor-scroll-inertia";
-        #input-processor-cells = <0>;
-        axis      = <0>;   /* 縦スクロール */
-        layer     = <SCL>;   /* 対象レイヤー */
-        scale     = <4>;   /* scroll_scalerと合わせる */
-        scale-div = <675>; /* scroll_scalerと合わせる */
-    };
-};
-
 // トラックボールの設定
 &trackball_listener{
     input-processors = <
@@ -134,9 +119,7 @@
         input-processors = <
             &zip_xy_to_scroll_mapper
             &zip_scroll_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)
-            &zip_y_scaler (-1) 1
-            &scroll_inertia_v
-            &zip_scroll_scaler 4 675
+            &zip_scroll_scaler 1 8
             &zip_scroll_snap
         >;
     };
@@ -148,8 +131,7 @@
            &zip_xy_scaler 1 3
        >;
     };
-};
-#endif
+}
 
 / {
     combos {
