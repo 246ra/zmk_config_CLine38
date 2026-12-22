@@ -87,7 +87,7 @@
         &zip_temp_layer AMO 10000
         &pointer_accel
         &zip_xy_transform INPUT_TRANSFORM_X_INVERT
-        &zip_xy_scaler 1 3
+        &zip_xy_scaler 1 6
     >;
     sound {
         layers = <RAI>;
@@ -108,6 +108,7 @@
     hiscroller {
         layers = <MAC>;
         input-processors = <
+            &pointer_accel
             &zip_xy_to_scroll_mapper
             &zip_scroll_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)
             &zip_scroll_scaler 2 1
@@ -117,6 +118,7 @@
     scroller {
         layers = <SCL>;
         input-processors = <
+            &pointer_accel
             &zip_xy_to_scroll_mapper
             &zip_scroll_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)
             &zip_scroll_scaler 1 8
@@ -128,7 +130,7 @@
        input-processors = <
            &pointer_accel
            &zip_xy_transform INPUT_TRANSFORM_X_INVERT
-           &zip_xy_scaler 1 3
+           &zip_xy_scaler 1 6
        >;
     };
 };
