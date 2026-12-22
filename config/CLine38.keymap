@@ -81,7 +81,7 @@
     track-remainders;         // Track fractional movements
 };
 
-#if IS_ENABLED(CONFIG_ZMK_SPLIT_ROLE_CENTRAL)
+//#if IS_ENABLED(CONFIG_ZMK_SPLIT_ROLE_CENTRAL)
     /* Central（親機・通常は左側）でのみ有効になる設定 */
 // 慣性スクロール
 / {
@@ -94,7 +94,7 @@
         scale-div = <675>; /* scroll_scalerと合わせる */
     };
 };
-#endif
+//#endif
 
 // トラックボールの設定
 &trackball_listener{
