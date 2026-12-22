@@ -23,7 +23,7 @@
         axis      = <1>;   /* 縦スクロール */
         layer     = <13>;   /* 対象レイヤー */
         scale     = <1>;   /* scroll_scalerと合わせる */
-        scale-div = <144>; /* scroll_scalerと合わせる */
+        scale-div = <10>; /* scroll_scalerと合わせる */
     };
 
     trackball_listener {
@@ -46,7 +46,7 @@
                 &zip_xy_to_scroll_mapper
                 //&zip_scroll_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)
                 &scroll_inertia_v
-                &zip_scroll_scaler 1 144
+                &zip_scroll_scaler 1 10
             >;
         };
     };
