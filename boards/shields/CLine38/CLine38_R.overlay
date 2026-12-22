@@ -5,6 +5,7 @@
 #include <behaviors/battery_history_request.dtsi>
 #include <dt-bindings/zmk/input_transform.h>
 #include <dt-bindings/zmk/bt.h>
+#include <dt-bindings/zmk/modifiers.h>
 
 &default_transform {
     col-offset = <6>;
@@ -25,7 +26,7 @@
         scale     = <3>;   /* scroll_scalerと合わせる */
         scale-div = <40>;  /* scroll_scalerと合わせる */
         swap-mod  = <(MOD_LSFT|MOD_RSFT)>;   /* オプション: Shiftを押している間だけ出力軸を反転 */
-        unlock-mod = <MOD_RGUI>;   /* オプション: 右GUIを押している間だけ両軸フリー （2Dスクロール） */
+        unlock-mod = <MOD_LCTL|MOD_RCTL)>>;   /* オプション: 右GUIを押している間だけ両軸フリー （2Dスクロール） */
     };
 
     trackball_listener {
