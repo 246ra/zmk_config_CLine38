@@ -25,8 +25,8 @@
         layer     = <13>;  /* 対象レイヤー */
         scale     = <3>;   /* scroll_scalerと合わせる */
         scale-div = <40>;  /* scroll_scalerと合わせる */
-        swap-mod  = <(MOD_LSFT|MOD_RSFT)>;   /* オプション: Shiftを押している間だけ出力軸を反転 */
-        unlock-mod = <MOD_LCTL|MOD_RCTL)>>;   /* オプション: 右GUIを押している間だけ両軸フリー （2Dスクロール） */
+        swap-mod   = <(MOD_LSFT|MOD_RSFT)>;   /* オプション: Shiftを押している間だけ出力軸を反転 */
+        unlock-mod = <(MOD_LCTL|MOD_RCTL)>;   /* オプション: 右GUIを押している間だけ両軸フリー （2Dスクロール） */
     };
 
     trackball_listener {
