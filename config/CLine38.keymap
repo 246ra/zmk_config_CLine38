@@ -55,6 +55,19 @@
         wait-ms = <0>;
         tap-ms = <10>;
     };
+
+#if IS_ENABLED(CONFIG_ZMK_SPLIT_ROLE_CENTRAL)
+/* Central（親機・通常は左側）でのみ有効になる設定 */
+// 慣性スクロール
+    scroll_inertia_v: scroll_inertia_v {
+        compatible = "zmk,input-processor-scroll-inertia";
+        #input-processor-cells = <0>;
+        axis      = <1>;   /* 縦スクロール */
+        layer     = <SCL>;   /* 対象レイヤー */
+        scale     = <4>;   /* scroll_scalerと合わせる */
+        scale-div = <675>; /* scroll_scalerと合わせる */
+    };
+#endif
 };
 
 // スクロールスナップ設定
@@ -80,21 +93,6 @@
     acceleration-exponent = <2>; // Smooth quadratic curve
     track-remainders;         // Track fractional movements
 };
-
-//#if IS_ENABLED(CONFIG_ZMK_SPLIT_ROLE_CENTRAL)
-    /* Central（親機・通常は左側）でのみ有効になる設定 */
-// 慣性スクロール
-/ {
-    scroll_inertia_v: scroll_inertia_v {
-        compatible = "zmk,input-processor-scroll-inertia";
-        #input-processor-cells = <0>;
-        axis      = <1>;   /* 縦スクロール */
-        layer     = <SCL>;   /* 対象レイヤー */
-        scale     = <4>;   /* scroll_scalerと合わせる */
-        scale-div = <675>; /* scroll_scalerと合わせる */
-    };
-};
-//#endif
 
 // トラックボールの設定
 &trackball_listener{
@@ -128,16 +126,18 @@
             &zip_scroll_snap
         >;
     };
+#if IS_ENABLED(CONFIG_ZMK_SPLIT_ROLE_CENTRAL)
     scroller {
         layers = <SCL>;
         input-processors = <
             &zip_y_scaler (-1) 1
             &zip_xy_to_scroll_mapper
-            &zip_scroll_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)
+            //&zip_scroll_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)
             &scroll_inertia_v
             &zip_scroll_scaler 4 675
         >;
     };
+#endif
     mouse {
        layers = <FMO>;
        input-processors = <
