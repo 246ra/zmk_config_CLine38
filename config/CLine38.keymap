@@ -88,7 +88,7 @@
     scroll_inertia_v: scroll_inertia_v {
         compatible = "zmk,input-processor-scroll-inertia";
         #input-processor-cells = <0>;
-        axis      = <0>;   /* 縦スクロール */
+        axis      = <1>;   /* 縦スクロール */
         layer     = <SCL>;   /* 対象レイヤー */
         scale     = <4>;   /* scroll_scalerと合わせる */
         scale-div = <675>; /* scroll_scalerと合わせる */
@@ -102,7 +102,7 @@
         &zip_temp_layer AMO 10000
         &pointer_accel
         &zip_xy_transform INPUT_TRANSFORM_X_INVERT
-        &zip_xy_scaler 1 4
+        &zip_xy_scaler 1 2
     >;
     sound {
         layers = <RAI>;
@@ -116,7 +116,7 @@
         input-processors = <
             &pointer_accel
             &zip_xy_transform INPUT_TRANSFORM_X_INVERT
-            &zip_xy_scaler 1 10
+            &zip_xy_scaler 1 8
             &zip_temp_layer AMO 10000
         >;
     };
@@ -146,7 +146,7 @@
        input-processors = <
            &pointer_accel
            &zip_xy_transform INPUT_TRANSFORM_X_INVERT
-           &zip_xy_scaler 1 4
+           &zip_xy_scaler 1 2
        >;
     };
 };
