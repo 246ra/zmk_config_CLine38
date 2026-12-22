@@ -5,6 +5,7 @@
 #include <behaviors/battery_history_request.dtsi>
 #include <dt-bindings/zmk/input_transform.h>
 #include <dt-bindings/zmk/bt.h>
+#include <scroll-snap.dtsi>
 
 &default_transform {
     col-offset = <6>;
@@ -15,12 +16,23 @@
     require-prior-idle-ms = <200>;
 };
 
+// スクロール方向ロック
+&zip_scroll_snap {
+    x-threshold = <5 8>;
+    y-threshold = <8 5>;
+    require-n-samples = <10>;
+    immediate-snap-threshold = <800>;
+    lock-duration-ms = <200>;
+    lock-for-next-n-events = <10>;
+    idle-reset-timeout-ms = <200>;
+};
+
 / {
     // 慣性スクロール
     scroll_inertia_v: scroll_inertia_v {
         compatible = "zmk,input-processor-scroll-inertia";
         #input-processor-cells = <0>;
-        axis      = <1>;   /* 縦スクロール */
+        axis      = <0>;   /* 縦スクロール */
         layer     = <13>;   /* 対象レイヤー */
         scale     = <1>;   /* scroll_scalerと合わせる */
         scale-div = <25>; /* scroll_scalerと合わせる */
@@ -30,15 +42,6 @@
         status = "okay";
         compatible = "zmk,input-listener";
         device = <&trackball>;
-        hiscroller {
-            layers = <11>;
-            input-processors = <
-                &zip_xy_to_scroll_mapper
-                &zip_scroll_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)
-                &zip_scroll_scaler 2 1
-                &zip_scroll_snap
-            >;
-        };
         scroller {
             layers = <13>;
             input-processors = <
@@ -46,6 +49,7 @@
                 &zip_xy_to_scroll_mapper
                 &scroll_inertia_v
                 &zip_scroll_scaler 1 25
+                &zip_scroll_snap
             >;
         };
     };
