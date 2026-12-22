@@ -102,7 +102,6 @@
         &zip_temp_layer AMO 10000
         &pointer_accel
         &zip_xy_transform INPUT_TRANSFORM_X_INVERT
-        &zip_xy_scaler 1 2
     >;
     sound {
         layers = <RAI>;
@@ -129,7 +128,6 @@
             &zip_scroll_snap
         >;
     };
-#if IS_ENABLED(CONFIG_ZMK_SPLIT_ROLE_CENTRAL)
     scroller {
         layers = <SCL>;
         input-processors = <
@@ -140,13 +138,11 @@
             &zip_scroll_scaler 4 675
         >;
     };
-#endif
     mouse {
        layers = <FMO>;
        input-processors = <
            &pointer_accel
            &zip_xy_transform INPUT_TRANSFORM_X_INVERT
-           &zip_xy_scaler 1 2
        >;
     };
 };
