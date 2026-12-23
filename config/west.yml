@@ -1,17 +1,13 @@
 manifest:
   remotes:
-    - name: cormoran
-      url-base: https://github.com/cormoran
+    - name: zmkfirmware 
+      url-base: https://github.com/zmkfirmware
     - name: badjeff    # <-- PMW3610
       url-base: https://github.com/badjeff
     - name: caksoylar  # <-- RGB LED
       url-base: https://github.com/caksoylar
     - name: takamaru-fpv  # <-- Battery level smoothing
       url-base: https://github.com/takamaru-fpv
-    - name: sekigon-gonnoc
-      url-base: https://github.com/sekigon-gonnoc
-    - name: eswai
-      url-base: https://github.com/eswai
     - name: zettaface
       url-base: https://github.com/zettaface
     - name: kot149
@@ -22,39 +18,19 @@ manifest:
       url-base: https://github.com/mjmjm0101
 
   projects:
-    # ZMK: DYA Studio 用カスタム RPC サブシステム付き cormoran fork
     - name: zmk
-      remote: cormoran
-      revision: v0.3-branch+dya
+      remote: zmkfirmware
+      revision: main
       import: app/west.yml
     - name: zmk-feature-non-lipo-battery-management
       remote: takamaru-fpv
       revision: voltage_division
-
-    # DYA Studio モジュール（すべて cormoran リポジトリ）
-    - name: zmk-module-ble-management
-      remote: cormoran
-      revision: zmk-v0.3.0.0
-    - name: zmk-module-battery-history
-      remote: cormoran
-      revision: main
-    - name: zmk-module-settings-rpc
-      remote: cormoran
-      revision: main
-    - name: zmk-module-runtime-input-processor
-      remote: cormoran
-      revision: zmk-v0.3.0.0
     - name: zmk-pmw3610-driver
       remote: badjeff
-      revision: zmk-0.3
+      revision: main
     - name: zmk-rgbled-widget
       remote: caksoylar
       revision: v0.3-branch
-  
-    # 個人的追加分
-    - name: zmk-naginata
-      remote: eswai
-      revision: main
     - name: zmk-input-processor-keybind
       remote: zettaface
       revision: main
