@@ -117,45 +117,7 @@ layers:
   - {t: BSPC, h: LOWER}
   - {t: RET, h: RAISE}
   - GLOBE
-  NAGINATA:
-  - '&ng Q'
-  - '&ng W'
-  - '&ng E'
-  - '&ng R'
-  - '&ng T'
-  - '&ng Y'
-  - '&ng U'
-  - '&ng I'
-  - '&ng O'
-  - '&ng P'
-  - '&ng A'
-  - '&ng S'
-  - '&ng D'
-  - '&ng F'
-  - '&ng G'
-  - '&ng H'
-  - '&ng J'
-  - '&ng K'
-  - '&ng L'
-  - '&ng SEMI'
-  - {t: '&ng Z', h: MOUSE}
-  - {t: '&ng X', h: MACRO}
-  - {t: '&ng C', h: RAISE}
-  - {t: '&ng V', h: LOWER}
-  - '&ng B'
-  - '&ng N'
-  - {t: '&ng M', h: LOWER}
-  - {t: '&ng COMMA', h: RAISE}
-  - {t: '&ng DOT', h: MACRO}
-  - {t: '&ng FSLH', h: MOUSE}
-  - MOUSE
-  - ''
-  - RAISE
-  - '&ng SPACE'
-  - MOVE
-  - {t: BSPC, h: LOWER}
-  - '&ng ENTER'
-  - ''
+  NAGINATA: ['', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
   AMOUSE:
   - '&mdea LALT'
   - '&mdea LGUI'
@@ -510,12 +472,6 @@ layers:
   - ''
   - ''
 combos:
-- p: [15, 16]
-  k: '&ng_on'
-  l: [default]
-- p: [13, 14]
-  k: '&ng_off'
-  l: [default, NAGINATA]
 - p: [25, 26]
   k: {t: WAKASAGI, h: toggle}
   l: [default]
