@@ -73,12 +73,12 @@
 // カーソル加速度
 &pointer_accel {
     input-type = <INPUT_EV_REL>;
-    min-factor = <900>;        // 0.9x minimum
-    max-factor = <2000>;       // 2.0x maximum
-    speed-threshold = <1500>;  // Start accelerating later
-    speed-max = <5000>;         // 6000 counts/sec for max accel
-    acceleration-exponent = <1>; // Linear acceleration
-    track-remainders;          // Track fractional movements
+    min-factor = <800>;        // Slight slowdown for precision
+    max-factor = <3000>;       // Good acceleration for large movements
+    speed-threshold = <1200>;  // Balanced acceleration point
+    speed-max = <6000>;
+    acceleration-exponent = <2>; // Smooth quadratic curve
+    track-remainders;         // Track fractional movements
 };
 
 // トラックボールの設定
