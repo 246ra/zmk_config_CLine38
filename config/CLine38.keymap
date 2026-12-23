@@ -64,7 +64,7 @@
     xy-threshold = <5 8>;
 
     require-n-samples = <10>;
-    immediate-snap-threshold = <500>;
+    immediate-snap-threshold = <600>;
     lock-duration-ms = <200>;
     lock-for-next-n-events = <10>;
     idle-reset-timeout-ms = <200>;
@@ -87,7 +87,7 @@
         &zip_temp_layer AMO 10000
         &pointer_accel
         &zip_xy_transform INPUT_TRANSFORM_X_INVERT
-        &zip_xy_scaler 2 3
+        &zip_xy_scaler 3 7
     >;
     sound {
         layers = <RAI>;
@@ -110,7 +110,7 @@
        input-processors = <
            &pointer_accel
            &zip_xy_transform INPUT_TRANSFORM_X_INVERT
-           &zip_xy_scaler 2 3
+           &zip_xy_scaler 3 7
        >;
     };
 };
