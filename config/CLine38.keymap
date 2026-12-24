@@ -60,8 +60,8 @@
 // カーソル加速度
 &pointer_accel {
     input-type = <INPUT_EV_REL>;
-    min-factor = <800>;        // Slight slowdown for precision
-    max-factor = <3000>;       // Good acceleration for large movements
+    min-factor = <500>;        // Slight slowdown for precision
+    max-factor = <5000>;       // Good acceleration for large movements
     speed-threshold = <1200>;  // Balanced acceleration point
     speed-max = <6000>;
     acceleration-exponent = <2>; // Smooth quadratic curve
@@ -74,7 +74,7 @@
         &zip_temp_layer AMO 10000
         &pointer_accel
         &zip_xy_transform INPUT_TRANSFORM_X_INVERT
-        &zip_xy_scaler 3 7
+        &zip_xy_scaler 3 10
     >;
     sound {
         layers = <RAI>;
@@ -88,7 +88,7 @@
         input-processors = <
             &pointer_accel
             &zip_xy_transform INPUT_TRANSFORM_X_INVERT
-            &zip_xy_scaler 1 10
+            &zip_xy_scaler 1 12
             &zip_temp_layer AMO 10000
         >;
     };
@@ -97,7 +97,7 @@
        input-processors = <
            &pointer_accel
            &zip_xy_transform INPUT_TRANSFORM_X_INVERT
-           &zip_xy_scaler 3 7
+           &zip_xy_scaler 3 10
        >;
     };
 };
