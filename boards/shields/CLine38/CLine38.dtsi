@@ -96,15 +96,8 @@
         status = "disabled";
     };
 
-    vbatt: vbatt {
-        // Disable default battery monitoring
-        status = "disabled";
-    };
 };
 
-&adc {
-    status = "okay";
-};
 
 &spi0 {
     status = "disabled";
