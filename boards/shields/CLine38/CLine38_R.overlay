@@ -17,23 +17,12 @@
     require-prior-idle-ms = <200>;
 };
 
-// スクロール軸固定
-&zip_scroll_snap {
-    x-threshold = <5 8>;
-    y-threshold = <8 5>;
-    require-n-samples = <10>;
-    immediate-snap-threshold = <700>;
-    lock-duration-ms = <200>;
-    lock-for-next-n-events = <10>;
-    idle-reset-timeout-ms = <200>;
-};
-
 / {
     // 慣性スクロール
     scroll_inertia_v: scroll_inertia_v {
         compatible = "zmk,input-processor-scroll-inertia";
         #input-processor-cells = <0>;
-        axis      = <0>;   /* 縦スクロール */
+        axis      = <1>;   /* 縦スクロール */
         layer     = <13>;  /* 対象レイヤー */
         scale     = <4>;   /* scroll_scalerと合わせる */
         scale-div = <675>;  /* scroll_scalerと合わせる */
@@ -52,7 +41,6 @@
                 &zip_y_scaler (-1) 1
                 &zip_xy_to_scroll_mapper
                 &zip_scroll_transform INPUT_TRANSFORM_X_INVERT
-                &zip_scroll_snap
                 &scroll_inertia_v
                 &zip_scroll_scaler 4 675
             >;
