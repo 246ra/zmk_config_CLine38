@@ -8,8 +8,6 @@ manifest:
       url-base: https://github.com/caksoylar
     - name: takamaru-fpv  # <-- Battery level smoothing
       url-base: https://github.com/takamaru-fpv
-    - name: sekigon-gonnoc
-      url-base: https://github.com/sekigon-gonnoc
     - name: eswai
       url-base: https://github.com/eswai
     - name: zettaface
