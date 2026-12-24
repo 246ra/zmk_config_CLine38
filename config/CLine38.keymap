@@ -57,19 +57,6 @@
     };
 };
 
-// スクロールスナップ設定
-&zip_scroll_snap {
-    x-threshold = <5 8>;
-    y-threshold = <8 5>;
-    xy-threshold = <5 8>;
-
-    require-n-samples = <10>;
-    immediate-snap-threshold = <600>;
-    lock-duration-ms = <200>;
-    lock-for-next-n-events = <10>;
-    idle-reset-timeout-ms = <200>;
-};
-
 // カーソル加速度
 &pointer_accel {
     input-type = <INPUT_EV_REL>;
