@@ -6,7 +6,8 @@ manifest:
       url-base: https://github.com/badjeff
     - name: caksoylar  # <-- RGB LED
       url-base: https://github.com/caksoylar
-
+    - name: sekigon-gonnoc
+      url-base: https://github.com/sekigon-gonnoc
 
   projects:
     - name: zmk
@@ -19,5 +20,7 @@ manifest:
     - name: zmk-rgbled-widget
       remote: caksoylar
       revision: main
+    - name: zmk-feature-non-lipo-battery-management
+      remote: sekigon-gonnoc
   self:
     path: config
