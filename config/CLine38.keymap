@@ -64,7 +64,7 @@
     max-factor = <4000>;       // Good acceleration for large movements
     speed-threshold = <800>;  // Balanced acceleration point
     speed-max = <6000>;
-    acceleration-exponent = <2>; // Smooth quadratic curve
+    acceleration-exponent = <1>; // Smooth quadratic curve
     track-remainders;         // Track fractional movements
 };
 
