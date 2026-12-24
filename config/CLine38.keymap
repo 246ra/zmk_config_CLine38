@@ -58,6 +58,7 @@
 };
 
 // カーソル加速度
+/*
 &pointer_accel {
     input-type = <INPUT_EV_REL>;
     min-factor = <500>;        // Slight slowdown for precision
@@ -65,6 +66,16 @@
     speed-threshold = <800>;  // Balanced acceleration point
     speed-max = <6000>;
     acceleration-exponent = <1>; // Smooth quadratic curve
+    track-remainders;         // Track fractional movements
+};
+*/
+&pointer_accel {
+    input-type = <INPUT_EV_REL>;
+    min-factor = <500>;        // Slight slowdown for precision
+    max-factor = <4000>;       // Good acceleration for large movements
+    speed-threshold = <1000>;  // Balanced acceleration point
+    speed-max = <5000>;
+    acceleration-exponent = <2>; // Smooth quadratic curve
     track-remainders;         // Track fractional movements
 };
 
