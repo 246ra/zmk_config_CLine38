@@ -10,12 +10,6 @@ manifest:
       url-base: https://github.com/takamaru-fpv
     - name: zettaface
       url-base: https://github.com/zettaface
-    - name: kot149
-      url-base: https://github.com/kot149
-    - name: oleksandrmaslov
-      url-base: https://github.com/oleksandrmaslov
-    - name: mjmjm0101
-      url-base: https://github.com/mjmjm0101
 
   projects:
     - name: zmk
@@ -33,15 +27,6 @@ manifest:
       revision: main
     - name: zmk-input-processor-keybind
       remote: zettaface
-      revision: main
-    - name: zmk-scroll-snap
-      remote: kot149
-      revision: v1
-    - name: zmk-pointing-acceleration
-      remote: oleksandrmaslov
-      revision: main
-    - name: zmk-input-processor-scroll-inertia
-      remote: mjmjm0101
       revision: main
   self:
     path: config
