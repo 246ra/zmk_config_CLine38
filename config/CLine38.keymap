@@ -74,7 +74,7 @@
         &zip_temp_layer AMO 10000
         &pointer_accel
         &zip_xy_transform INPUT_TRANSFORM_X_INVERT
-        &zip_xy_scaler 3 10
+        &zip_xy_scaler 3 7
     >;
     sound {
         layers = <RAI>;
@@ -97,7 +97,7 @@
        input-processors = <
            &pointer_accel
            &zip_xy_transform INPUT_TRANSFORM_X_INVERT
-           &zip_xy_scaler 3 10
+           &zip_xy_scaler 3 7
        >;
     };
 };
