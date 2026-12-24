@@ -17,18 +17,29 @@
     require-prior-idle-ms = <200>;
 };
 
+// スクロールスナップ
+&zip_scroll_snap {
+    x-threshold = <5 8>;
+    y-threshold = <8 5>;
+    require-n-samples = <10>;
+    immediate-snap-threshold = <700>;
+    lock-duration-ms = <200>;
+    lock-for-next-n-events = <10>;
+    idle-reset-timeout-ms = <200>;
+};
+
 / {
     // 慣性スクロール
     scroll_inertia_v: scroll_inertia_v {
         compatible = "zmk,input-processor-scroll-inertia";
         #input-processor-cells = <0>;
-        axis      = <1>;   /* 縦スクロール */
+        axis      = <0>;   /* 縦スクロール */
         layer     = <13>;  /* 対象レイヤー */
         scale     = <1>;   /* scroll_scalerと合わせる */
         scale-div = <20>;  /* scroll_scalerと合わせる */
         start     = <30>;
-        move      = <60>;
-        stop      = <10>;
+        move      = <50>;
+        stop      = <20>;
         //swap-mod   = <(MOD_LSFT|MOD_RSFT)>;   /* オプション: Shiftを押している間だけ出力軸を反転 */
         //unlock-mod = <(MOD_LGUI|MOD_RGUI)>;   /* オプション: 右GUIを押している間だけ両軸フリー （2Dスクロール） */
     };
@@ -43,6 +54,7 @@
                 &zip_y_scaler (-1) 1
                 &zip_xy_to_scroll_mapper
                 &zip_scroll_transform INPUT_TRANSFORM_X_INVERT
+                &zip_scroll_snap
                 &scroll_inertia_v
                 &zip_scroll_scaler 1 20
             >;
