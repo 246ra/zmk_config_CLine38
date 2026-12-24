@@ -4,6 +4,10 @@
 #include <dt-bindings/zmk/input_transform.h>
 
 / {
+    chosen {
+        zmk,physical-layout = &cline38_physical_layout;
+    };
+    
     cline38_physical_layout: cline38_physical_layout {
         compatible = "zmk,physical-layout";
         display-name = "Default";
