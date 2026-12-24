@@ -22,5 +22,6 @@ manifest:
       revision: main
     - name: zmk-feature-non-lipo-battery-management
       remote: sekigon-gonnoc
+      revision: voltage_division
   self:
     path: config
