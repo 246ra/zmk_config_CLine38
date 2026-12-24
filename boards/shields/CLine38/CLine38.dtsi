@@ -6,6 +6,7 @@
 / {
     chosen {
         zmk,physical-layout = &cline38_physical_layout;
+        zmk,battery = &non_lipo_battery;
     };
     
     cline38_physical_layout: cline38_physical_layout {
@@ -96,8 +97,18 @@
         status = "disabled";
     };
 
+    non_lipo_battery: non_lipo_battery {
+        compatible = "zmk,non-lipo-battery";
+        io-channels = <&adc 0>;  // Replace with your ADC channel number
+        
+        // Optional: Power control GPIO for the voltage divider
+        //power-gpios = <&gpio0 3 GPIO_ACTIVE_HIGH>;  // Replace with your GPIO
+    };
 };
 
+&adc {
+    status = "okay";
+};
 
 &spi0 {
     status = "disabled";
