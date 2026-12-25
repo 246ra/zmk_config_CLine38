@@ -39,8 +39,8 @@
         scale-div = <30>;  /* scroll_scalerと合わせる */
         start     = <20>;
         move      = <40>;
-        //stop      = <20>;
-        friction  = <70>;
+        stop      = <20>;
+        friction  = <90>;
         tick      = <16>;
         //swap-mod   = <(MOD_LSFT|MOD_RSFT)>;   /* オプション: Shiftを押している間だけ出力軸を反転 */
         //unlock-mod = <(MOD_LGUI|MOD_RGUI)>;   /* オプション: 右GUIを押している間だけ両軸フリー （2Dスクロール） */
