@@ -40,6 +40,7 @@
         start     = <30>;
         move      = <50>;
         stop      = <20>;
+        friction  = <50>;
         //swap-mod   = <(MOD_LSFT|MOD_RSFT)>;   /* オプション: Shiftを押している間だけ出力軸を反転 */
         //unlock-mod = <(MOD_LGUI|MOD_RGUI)>;   /* オプション: 右GUIを押している間だけ両軸フリー （2Dスクロール） */
     };
