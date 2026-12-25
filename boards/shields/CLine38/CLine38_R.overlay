@@ -37,8 +37,8 @@
         layer     = <13>;  /* 対象レイヤー */
         scale     = <1>;   /* scroll_scalerと合わせる */
         scale-div = <30>;  /* scroll_scalerと合わせる */
-        start     = <40>;
-        move      = <80>;
+        start     = <20>;
+        move      = <40>;
         //stop      = <20>;
         friction  = <70>;
         tick      = <16>;
