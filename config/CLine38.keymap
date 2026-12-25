@@ -68,23 +68,14 @@
     acceleration-exponent = <1>; // Smooth quadratic curve
     track-remainders;         // Track fractional movements
 };
-&pointer_accel {
-    input-type = <INPUT_EV_REL>;
-    min-factor = <500>;        // Slight slowdown for precision
-    max-factor = <4000>;       // Good acceleration for large movements
-    speed-threshold = <1000>;  // Balanced acceleration point
-    speed-max = <5000>;
-    acceleration-exponent = <2>; // Smooth quadratic curve
-    track-remainders;         // Track fractional movements
-};
 */
 &pointer_accel {
     input-type = <INPUT_EV_REL>;
-    min-factor = <100>;        // Slight slowdown for precision
-    max-factor = <10000>;       // Good acceleration for large movements
-    speed-threshold = <3000>;  // Balanced acceleration point
-    speed-max = <3000>;
-    acceleration-exponent = <1>; // Smooth quadratic curve
+    min-factor = <800>;        // Slight slowdown for precision
+    max-factor = <5000>;       // Good acceleration for large movements
+    speed-threshold = <500>;  // Balanced acceleration point
+    speed-max = <6000>;
+    acceleration-exponent = <2>; // Smooth quadratic curve
     track-remainders;         // Track fractional movements
 };
 
