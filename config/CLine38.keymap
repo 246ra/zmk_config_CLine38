@@ -82,8 +82,8 @@
     input-type = <INPUT_EV_REL>;
     min-factor = <100>;        // Slight slowdown for precision
     max-factor = <10000>;       // Good acceleration for large movements
-    speed-threshold = <5000>;  // Balanced acceleration point
-    speed-max = <5000>;
+    speed-threshold = <3000>;  // Balanced acceleration point
+    speed-max = <3000>;
     acceleration-exponent = <1>; // Smooth quadratic curve
     track-remainders;         // Track fractional movements
 };
