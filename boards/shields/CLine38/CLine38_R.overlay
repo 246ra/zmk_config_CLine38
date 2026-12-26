@@ -35,8 +35,8 @@
         #input-processor-cells = <0>;
         axis      = <1>;   /* 縦スクロール */
         layer     = <13>;  /* 対象レイヤー */
-        scale = <4>;
-        scale-div = <675>;
+        scale = <1>;
+        scale-div = <30>;
 
         /* 50Hz向け調整 */
         tick = <20>;
@@ -59,7 +59,7 @@
                 &zip_xy_to_scroll_mapper
                 &zip_scroll_transform INPUT_TRANSFORM_X_INVERT
                 &scroll_inertia_v
-                &zip_scroll_scaler 4 675
+                &zip_scroll_scaler 1 30
                 //&zip_scroll_snap
             >;
         };
