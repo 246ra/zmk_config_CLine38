@@ -41,11 +41,11 @@
         /* 50Hz + scale(1/30) 向け調整 */
         tick = <20>;
         release = <60>;
-        stop = <3>;
+        stop = <6>;           /* 12 → 6 に下げて余韻を残す */
         decay-fast = <975>;
         decay-slow = <975>;
-        decay-tail = <975>;
-        friction = <88>;
+        decay-tail = <975>;    /* 955 → 975 に戻して減速を緩やかに */
+        friction = <70>;       /* 100 → 70 に下げて急ブレーキを防ぐ */
         min-events = <5>;
     };
 
