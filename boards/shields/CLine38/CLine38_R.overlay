@@ -38,9 +38,10 @@
         scale = <1>;
         scale-div = <30>;
 
-        /* 50Hz向け調整 */
+        /* 50Hz + scale(1/30) 向け調整 */
         tick = <20>;
         release = <60>;
+        stop = <3>;
         decay-fast = <975>;
         decay-slow = <975>;
         decay-tail = <975>;
