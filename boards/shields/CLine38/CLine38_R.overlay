@@ -27,43 +27,6 @@
     lock-for-next-n-events = <10>;
     idle-reset-timeout-ms = <200>;
 };
-/*
-/ {
-    // 慣性スクロール
-    scroll_inertia_v: scroll_inertia_v {
-        compatible = "zmk,input-processor-scroll-inertia";
-        #input-processor-cells = <0>;
-        axis      = <1>;   /* 縦スクロール */
-        layer     = <13>;  /* 対象レイヤー */
-        scale     = <1>;   /* scroll_scalerと合わせる */
-        scale-div = <30>;  /* scroll_scalerと合わせる */
-        start     = <20>;
-        move      = <40>;
-        stop      = <5>;
-        //friction  = <50>;
-        tick      = <16>;
-        //swap-mod   = <(MOD_LSFT|MOD_RSFT)>;   /* オプション: Shiftを押している間だけ出力軸を反転 */
-        //unlock-mod = <(MOD_LGUI|MOD_RGUI)>;   /* オプション: 右GUIを押している間だけ両軸フリー （2Dスクロール） */
-    };
-
-    trackball_listener {
-        status = "okay";
-        compatible = "zmk,input-listener";
-        device = <&trackball>;
-        scroller {
-            layers = <13>;
-            input-processors = <
-                &zip_y_scaler (-1) 1
-                &zip_xy_to_scroll_mapper
-                &zip_scroll_transform INPUT_TRANSFORM_X_INVERT
-                &scroll_inertia_v
-                &zip_scroll_scaler 1 30
-                //&zip_scroll_snap
-            >;
-        };
-    };
-};
-*/
 
 / {
     // 慣性スクロール
