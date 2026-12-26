@@ -41,7 +41,7 @@
         /* 50Hz + scale(1/30) 向け調整 */
         tick = <20>;
         release = <60>;
-        stop = <12>;
+        stop = <3>;
         decay-fast = <975>;
         decay-slow = <975>;
         decay-tail = <975>;
