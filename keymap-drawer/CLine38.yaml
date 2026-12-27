@@ -207,12 +207,12 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&mkpea MB1'
+  - '&wmkpea MB1'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&mkpea MB1'
+  - '&wmkpea MB1'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -491,7 +491,7 @@ layers:
   - ''
   - ''
   - RSHFT
-  - LCTRL
+  - LGUI
   - ''
   - ''
   - ''
@@ -500,7 +500,7 @@ layers:
   - ''
   - ''
   - ''
-  - RCTRL
+  - RGUI
   - ''
   - ''
   - ''
