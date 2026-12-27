@@ -101,8 +101,8 @@ layers:
   - {t: H, h: RGUI}
   - {t: Z, h: MOUSE}
   - {t: X, h: MACRO}
-  - {t: C, h: LOWER}
-  - {t: V, h: RAISE}
+  - {t: C, h: RAISE}
+  - {t: V, h: LOWER}
   - {t: ;, s: ''''}
   - G
   - {t: D, h: LOWER}
