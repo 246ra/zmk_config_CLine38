@@ -472,7 +472,7 @@
                 <&macro_release>,
                 <&macro_param_1to1 &mkp MACRO_PLACEHOLDER>,
                 <&macro_tap>,
-                <&ea>;
+                <&ea>,
                 <&sl_150 CLI>;
         };
     };
