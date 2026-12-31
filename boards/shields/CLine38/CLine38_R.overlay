@@ -28,6 +28,8 @@
 
         /* 50Hz + scale(1/30) 向け調整 */
         tick = <20>;
+        start = <20>;           /* 瞬間速度のしきい値（1000 CPI標準） */
+        move = <30>;            /* 累積移動量のしきい値（1000 CPI標準） */
         release = <60>;
         stop = <6>;           /* 12 → 6 に下げて余韻を残す */
         decay-fast = <975>;
@@ -37,8 +39,28 @@
         min-events = <5>;
         /* オプション: Shiftを押している間だけ出力軸を反転 */
         swap-mod  = <(MOD_LSFT|MOD_RSFT)>;
-        /* オプション: 右GUIを押している間だけ両軸フリー （2Dスクロール） */
-        unlock-mod = <(MOD_LGUI|MOD_RGUI)>;
+    };
+
+    // 慣性スクロール(フリー)
+    scroll_inertia_free: scroll_inertia_free {
+        compatible = "zmk,input-processor-scroll-inertia";
+        #input-processor-cells = <0>;
+        axis      = <0>;   /* 縦スクロール */
+        layer     = <13>;  /* 対象レイヤー */
+        scale = <1>;
+        scale-div = <30>;
+
+        /* 50Hz + scale(1/30) 向け調整 */
+        tick = <20>;
+        start = <20>;           /* 瞬間速度のしきい値（1000 CPI標準） */
+        move = <30>;            /* 累積移動量のしきい値（1000 CPI標準） */
+        release = <60>;
+        stop = <6>;           /* 12 → 6 に下げて余韻を残す */
+        decay-fast = <975>;
+        decay-slow = <975>;
+        decay-tail = <975>;    /* 955 → 975 に戻して減速を緩やかに */
+        friction = <70>;       /* 100 → 70 に下げて急ブレーキを防ぐ */
+        min-events = <5>;
     };
 
     trackball_listener {
@@ -52,6 +74,16 @@
                 &zip_xy_to_scroll_mapper
                 &zip_scroll_transform INPUT_TRANSFORM_X_INVERT
                 &scroll_inertia_v
+                &zip_scroll_scaler 1 30
+            >;
+        };
+        scroller_free {
+            layers = <11>;
+            input-processors = <
+                &zip_y_scaler (-1) 1
+                &zip_xy_to_scroll_mapper
+                &zip_scroll_transform INPUT_TRANSFORM_X_INVERT
+                &scroll_inertia_free
                 &zip_scroll_scaler 1 30
             >;
         };
