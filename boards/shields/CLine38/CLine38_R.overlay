@@ -46,7 +46,7 @@
         compatible = "zmk,input-processor-scroll-inertia";
         #input-processor-cells = <0>;
         axis      = <0>;   /* 縦スクロール */
-        layer     = <13>;  /* 対象レイヤー */
+        layer     = <11>;  /* 対象レイヤー */
         scale = <1>;
         scale-div = <30>;
 
