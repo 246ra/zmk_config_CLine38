@@ -705,7 +705,7 @@
 &mdea LALT   &mdea LGUI   &moea MAC    &ea              &ea                                                       &ea            &ea          &moea MAC   &mdea LGUI  &mdea LALT
 &mdea LSHFT  &cmkpea MB1  &moea SCL    &mkpea MB2       &ea                                                       &ea            &cmkpea MB1  &moea SCL   &mkpea MB2  &mdea RSHFT
 &mdea LCTRL  &mkpea MB4   &mkpea MB3   &mkpea MB5       &ea                                                       &ea            &mkpea MB4   &mkpea MB3  &mkpea MB5  &mdea RCTRL
-             &kpea TAB    &kpea GLOBE  &ltea SET LANG2  &ltea MOV SPACE  &mtea LSHFT LANG1        &ltea LOW BSPC  &ltea RAI RET                           &kp GLOBE
+             &kpea TAB    &kpea GLOBE  &ltea SET LANG2  &ltea MOV SPACE  &mtea LSHFT LANG1        &ltea LOW BSPC  &ltea RAI RET                           &kpea GLOBE
             >;
         };
 
