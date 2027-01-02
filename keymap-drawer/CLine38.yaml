@@ -194,7 +194,7 @@ layers:
   - {t: '&kpea LANG1', h: '&moea LSHFT'}
   - {t: '&kpea BSPC', h: '&moea 9'}
   - {t: '&kpea RET', h: '&moea 10'}
-  - GLOBE
+  - '&kpea GLOBE'
   CLICK:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
